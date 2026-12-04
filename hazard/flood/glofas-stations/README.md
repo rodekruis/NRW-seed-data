@@ -50,3 +50,7 @@ The pipeline reads each station's forecast in the GloFAS cell of its coordinates
 - 4 stations (G5142, G1966, G1967, G5368) lay in a small cell next to the river. They moved to GloFAS's own river cell (LISFLOOD X/Y in the GloFAS viewer), with the v4 thresholds of that cell.
 
 The method and the proposal are in `data/analysis/glofas_v5_thresholds/` in the NRW repository (`results/station_location_proposal.csv`); production is updated by a Prisma data migration in the NRW repository. The mock forecasts for ETH, KEN and PHL were regenerated for the new locations.
+
+## GloFAS v5 Thresholds
+
+From the GloFAS v5 release (December 2026, AB#45891), the thresholds are those of GloFAS v5. They are written by `update_glofas_station_thresholds.py` in the NRW repository (`data/data_management/seed_data_management/flood/`), which also writes the production data migration; the mock forecasts are regenerated with them.
