@@ -103,39 +103,39 @@
     "thresholds": [
       {
         "return_period": 1.5,
-        "threshold_value": 256.3724478387139
+        "threshold_value": 215.0814109238102
       },
       {
         "return_period": 2.0,
-        "threshold_value": 286.24744174757086
+        "threshold_value": 243.01025159648194
       },
       {
         "return_period": 5.0,
-        "threshold_value": 359.76896269927147
+        "threshold_value": 311.7423440928686
       },
       {
         "return_period": 10.0,
-        "threshold_value": 408.4466068879217
+        "threshold_value": 357.2489699021803
       },
       {
         "return_period": 20.0,
-        "threshold_value": 455.139371873266
+        "threshold_value": 400.9000179265139
       },
       {
         "return_period": 50.0,
-        "threshold_value": 515.5783666729857
+        "threshold_value": 457.4018221219409
       },
       {
         "return_period": 100.0,
-        "threshold_value": 560.8688882226699
+        "threshold_value": 499.7419733602088
       },
       {
         "return_period": 200.0,
-        "threshold_value": 605.9941522669926
+        "threshold_value": 541.9276324987868
       },
       {
         "return_period": 500.0,
-        "threshold_value": 665.528369573217
+        "threshold_value": 597.5835993180743
       }
     ]
   },
@@ -230,39 +230,39 @@
     "thresholds": [
       {
         "return_period": 1.5,
-        "threshold_value": 64.17517509671944
+        "threshold_value": 22.541575971596732
       },
       {
         "return_period": 2.0,
-        "threshold_value": 74.36040824554064
+        "threshold_value": 26.620503274535615
       },
       {
         "return_period": 5.0,
-        "threshold_value": 99.42598096610978
+        "threshold_value": 36.658628807829125
       },
       {
         "return_period": 10.0,
-        "threshold_value": 116.02157113457432
+        "threshold_value": 43.30474135699237
       },
       {
         "return_period": 20.0,
-        "threshold_value": 131.94045966020025
+        "threshold_value": 49.67985207766655
       },
       {
         "return_period": 50.0,
-        "threshold_value": 152.54582798909678
+        "threshold_value": 57.93177898358874
       },
       {
         "return_period": 100.0,
-        "threshold_value": 167.9866519378001
+        "threshold_value": 64.11543697786135
       },
       {
         "return_period": 200.0,
-        "threshold_value": 183.37113491362044
+        "threshold_value": 70.27653184282619
       },
       {
         "return_period": 500.0,
-        "threshold_value": 203.66803892124648
+        "threshold_value": 78.40492661908296
       }
     ]
   },
@@ -308,39 +308,39 @@
     "thresholds": [
       {
         "return_period": 1.5,
-        "threshold_value": 29.23187458873051
+        "threshold_value": 16.32557661191271
       },
       {
         "return_period": 2.0,
-        "threshold_value": 36.71595415067581
+        "threshold_value": 19.58825352364996
       },
       {
         "return_period": 5.0,
-        "threshold_value": 55.13406375754097
+        "threshold_value": 27.61760976910194
       },
       {
         "return_period": 10.0,
-        "threshold_value": 67.32845492988253
+        "threshold_value": 32.93374226093101
       },
       {
         "return_period": 20.0,
-        "threshold_value": 79.02560771202687
+        "threshold_value": 38.03310417971929
       },
       {
         "return_period": 50.0,
-        "threshold_value": 94.1663721622248
+        "threshold_value": 44.63370512053462
       },
       {
         "return_period": 100.0,
-        "threshold_value": 105.51224448989564
+        "threshold_value": 49.579926680663036
       },
       {
         "return_period": 200.0,
-        "threshold_value": 116.81671763529025
+        "threshold_value": 54.508100309170786
       },
       {
         "return_period": 500.0,
-        "threshold_value": 131.73082340338655
+        "threshold_value": 61.00988962688446
       }
     ]
   },
@@ -408,39 +408,39 @@
     "thresholds": [
       {
         "return_period": 1.5,
-        "threshold_value": 21.869568806505217
+        "threshold_value": 14.51429164271568
       },
       {
         "return_period": 2.0,
-        "threshold_value": 33.16118330842683
+        "threshold_value": 26.713048401305905
       },
       {
         "return_period": 5.0,
-        "threshold_value": 60.94952946555982
+        "threshold_value": 56.73384617443946
       },
       {
         "return_period": 10.0,
-        "threshold_value": 79.34783256536366
+        "threshold_value": 76.61022649606033
       },
       {
         "return_period": 20.0,
-        "threshold_value": 96.99592661525145
+        "threshold_value": 95.67612770360398
       },
       {
         "return_period": 50.0,
-        "threshold_value": 119.83957412340224
+        "threshold_value": 120.35498114688123
       },
       {
         "return_period": 100.0,
-        "threshold_value": 136.95767334344572
+        "threshold_value": 138.84830896277384
       },
       {
         "return_period": 200.0,
-        "threshold_value": 154.013311494885
+        "threshold_value": 157.27415773192297
       },
       {
         "return_period": 500.0,
-        "threshold_value": 176.5149874298287
+        "threshold_value": 181.5835663948107
       }
     ]
   },
@@ -559,39 +559,39 @@
     "thresholds": [
       {
         "return_period": 1.5,
-        "threshold_value": 169.81653471947095
+        "threshold_value": 131.55974196418154
       },
       {
         "return_period": 2.0,
-        "threshold_value": 184.7037453474566
+        "threshold_value": 143.40461159468174
       },
       {
         "return_period": 5.0,
-        "threshold_value": 221.34075258625415
+        "threshold_value": 172.55450308472837
       },
       {
         "return_period": 10.0,
-        "threshold_value": 245.5976392695259
+        "threshold_value": 191.85426766688954
       },
       {
         "return_period": 20.0,
-        "threshold_value": 268.86542734876537
+        "threshold_value": 210.36706521343638
       },
       {
         "return_period": 50.0,
-        "threshold_value": 298.98319234219707
+        "threshold_value": 234.32998270172823
       },
       {
         "return_period": 100.0,
-        "threshold_value": 321.5522189943356
+        "threshold_value": 252.2868172667832
       },
       {
         "return_period": 200.0,
-        "threshold_value": 344.0388950593016
+        "threshold_value": 270.1781303588484
       },
       {
         "return_period": 500.0,
-        "threshold_value": 373.7057942497738
+        "threshold_value": 293.78232069600654
       }
     ]
   },
@@ -633,39 +633,39 @@
     "thresholds": [
       {
         "return_period": 1.5,
-        "threshold_value": 24.450986165294175
+        "threshold_value": 16.06779808263385
       },
       {
         "return_period": 2.0,
-        "threshold_value": 30.165382869942214
+        "threshold_value": 19.45923814245382
       },
       {
         "return_period": 5.0,
-        "threshold_value": 44.22835266765504
+        "threshold_value": 27.805476878943367
       },
       {
         "return_period": 10.0,
-        "threshold_value": 53.539262333118984
+        "threshold_value": 33.33141315269465
       },
       {
         "return_period": 20.0,
-        "threshold_value": 62.470510425660144
+        "threshold_value": 38.63202389618702
       },
       {
         "return_period": 50.0,
-        "threshold_value": 74.03109496567463
+        "threshold_value": 45.4931207976412
       },
       {
         "return_period": 100.0,
-        "threshold_value": 82.6941262581623
+        "threshold_value": 50.63454742294341
       },
       {
         "return_period": 200.0,
-        "threshold_value": 91.3255476046551
+        "threshold_value": 55.75721384613216
       },
       {
         "return_period": 500.0,
-        "threshold_value": 102.7130690959191
+        "threshold_value": 62.51559947520834
       }
     ]
   },
@@ -706,39 +706,39 @@
     "thresholds": [
       {
         "return_period": 1.5,
-        "threshold_value": 56.955032770613826
+        "threshold_value": 54.599942652637246
       },
       {
         "return_period": 2.0,
-        "threshold_value": 68.94493283925475
+        "threshold_value": 66.14013325678873
       },
       {
         "return_period": 5.0,
-        "threshold_value": 98.45174016429456
+        "threshold_value": 94.54021822009327
       },
       {
         "return_period": 10.0,
-        "threshold_value": 117.9878140854928
+        "threshold_value": 113.34354563873254
       },
       {
         "return_period": 20.0,
-        "threshold_value": 136.72728522348825
+        "threshold_value": 131.38014873929336
       },
       {
         "return_period": 50.0,
-        "threshold_value": 160.98360842504417
+        "threshold_value": 154.72668136252872
       },
       {
         "return_period": 100.0,
-        "threshold_value": 179.16030928376304
+        "threshold_value": 172.22162220969102
       },
       {
         "return_period": 200.0,
-        "threshold_value": 197.2706864143191
+        "threshold_value": 189.6527269564525
       },
       {
         "return_period": 500.0,
-        "threshold_value": 221.16389015334192
+        "threshold_value": 212.64975976853697
       }
     ]
   },
@@ -787,39 +787,39 @@
     "thresholds": [
       {
         "return_period": 1.5,
-        "threshold_value": 82.05683707181399
+        "threshold_value": 40.58912803707307
       },
       {
         "return_period": 2.0,
-        "threshold_value": 92.78778927989475
+        "threshold_value": 45.472997133184286
       },
       {
         "return_period": 5.0,
-        "threshold_value": 119.19636127843863
+        "threshold_value": 57.49206181217832
       },
       {
         "return_period": 10.0,
-        "threshold_value": 136.6811338271455
+        "threshold_value": 65.44972844299782
       },
       {
         "return_period": 20.0,
-        "threshold_value": 153.45294743987833
+        "threshold_value": 73.08291332730673
       },
       {
         "return_period": 50.0,
-        "threshold_value": 175.16233980591178
+        "threshold_value": 82.96328819208179
       },
       {
         "return_period": 100.0,
-        "threshold_value": 191.43047441077366
+        "threshold_value": 90.36723877423356
       },
       {
         "return_period": 200.0,
-        "threshold_value": 207.63924932513748
+        "threshold_value": 97.74417358440566
       },
       {
         "return_period": 500.0,
-        "threshold_value": 229.02365002518883
+        "threshold_value": 107.47663829887844
       }
     ]
   }
