@@ -41,3 +41,18 @@ spatial migration is not a recurring forecast update; rerun it only when the
 admin-area dataset or the station mappings are intentionally migrated again.
 The consolidated station and country summary is available in
 [`station-area-migration-report.md`](station-area-migration-report.md).
+
+## Station Location Fixes
+
+The pipeline reads each station's forecast in the GloFAS cell of its coordinates. In November 2026 (AB#45972), 17 stations were moved to the centre of their river cell:
+
+- 13 stations lay on a cell boundary next to a much smaller stream, so the forecast could come from the wrong cell. Their thresholds already belonged to the river cell and are unchanged.
+- 4 stations (G5142, G1966, G1967, G5368) lay in a small cell next to the river. They moved to GloFAS's own river cell (LISFLOOD X/Y in the GloFAS viewer), with the v4 thresholds of that cell.
+
+The method and the proposal are in `data/analysis/glofas_v5_thresholds/` in the NRW repository (`results/station_location_proposal.csv`); production is updated by a Prisma data migration in the NRW repository. The mock forecasts for ETH, KEN and PHL were regenerated for the new locations.
+
+## GloFAS v5 Thresholds
+
+From the GloFAS v5 release (December 2026, AB#45891), the thresholds are those of GloFAS v5. They are written by `update_glofas_station_thresholds.py` in the NRW repository (`data/data_management/seed_data_management/flood/`), which also writes the production data migration; the mock forecasts are regenerated with them.
+
+Until ECMWF published its v5 threshold maps (11 December 2026), the thresholds were computed by NRW from the v5 reanalysis with ECMWF's method. Since then they are sampled from ECMWF's maps (`flood_threshold_glofas_v5_rl_*.nc`); the two differed by at most 9%, at stations with a strong trend. G6110 and G1344 lay on a cell boundary, where ECMWF's maps and the forecast gave different cells; they moved to the centre of the cell the forecast is read from.

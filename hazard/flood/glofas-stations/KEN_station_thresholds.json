@@ -2,8 +2,8 @@
   {
     "station_code": "G5142",
     "station_name": "ATHI MUNYU (3DA02)",
-    "lat": -1.095,
-    "lon": 37.194,
+    "lat": -1.075,
+    "lon": 37.225,
     "pcodes": {
       "3": [
         "KEN.14.1.1_1",
@@ -24,39 +24,39 @@
     "thresholds": [
       {
         "return_period": 1.5,
-        "threshold_value": 2.414147407025069
+        "threshold_value": 151.77154541015625
       },
       {
         "return_period": 2.0,
-        "threshold_value": 3.2877185651133445
+        "threshold_value": 219.56546020507812
       },
       {
         "return_period": 5.0,
-        "threshold_value": 5.43755265037311
+        "threshold_value": 386.40435791015625
       },
       {
         "return_period": 10.0,
-        "threshold_value": 6.860929878051187
+        "threshold_value": 496.8662109375
       },
       {
         "return_period": 20.0,
-        "threshold_value": 8.226267488061486
+        "threshold_value": 602.8239135742188
       },
       {
         "return_period": 50.0,
-        "threshold_value": 9.993556975783513
+        "threshold_value": 739.9752197265625
       },
       {
         "return_period": 100.0,
-        "threshold_value": 11.317891751592455
+        "threshold_value": 842.7508544921875
       },
       {
         "return_period": 200.0,
-        "threshold_value": 12.637394252262471
+        "threshold_value": 945.1514892578125
       },
       {
         "return_period": 500.0,
-        "threshold_value": 14.378227248471354
+        "threshold_value": 1080.2496337890625
       }
     ]
   },
@@ -80,47 +80,47 @@
     "thresholds": [
       {
         "return_period": 1.5,
-        "threshold_value": 1002.886529459274
+        "threshold_value": 425.0804748535156
       },
       {
         "return_period": 2.0,
-        "threshold_value": 1072.375357177624
+        "threshold_value": 470.3879089355469
       },
       {
         "return_period": 5.0,
-        "threshold_value": 1243.3854105550458
+        "threshold_value": 581.8882446289062
       },
       {
         "return_period": 10.0,
-        "threshold_value": 1356.6089459666275
+        "threshold_value": 655.7111206054688
       },
       {
         "return_period": 20.0,
-        "threshold_value": 1465.2156794661805
+        "threshold_value": 726.5238037109375
       },
       {
         "return_period": 50.0,
-        "threshold_value": 1605.7959557307008
+        "threshold_value": 818.18359375
       },
       {
         "return_period": 100.0,
-        "threshold_value": 1711.1410901545505
+        "threshold_value": 886.8696899414062
       },
       {
         "return_period": 200.0,
-        "threshold_value": 1816.1018378784638
+        "threshold_value": 955.30517578125
       },
       {
         "return_period": 500.0,
-        "threshold_value": 1954.577614053018
+        "threshold_value": 1045.5927734375
       }
     ]
   },
   {
     "station_code": "G5305",
     "station_name": "TANA HOLA (4G04)",
-    "lat": -1.5,
-    "lon": 40.05,
+    "lat": -1.525,
+    "lon": 40.075,
     "pcodes": {
       "3": [
         "KEN.21.2.7_1",
@@ -136,39 +136,39 @@
     "thresholds": [
       {
         "return_period": 1.5,
-        "threshold_value": 512.0140295709197
+        "threshold_value": 456.36920166015625
       },
       {
         "return_period": 2.0,
-        "threshold_value": 633.2242436490135
+        "threshold_value": 587.4185180664062
       },
       {
         "return_period": 5.0,
-        "threshold_value": 931.5191762300947
+        "threshold_value": 909.92724609375
       },
       {
         "return_period": 10.0,
-        "threshold_value": 1129.016377097284
+        "threshold_value": 1123.4560546875
       },
       {
         "return_period": 20.0,
-        "threshold_value": 1318.460433790257
+        "threshold_value": 1328.278076171875
       },
       {
         "return_period": 50.0,
-        "threshold_value": 1563.6763331035272
+        "threshold_value": 1593.399169921875
       },
       {
         "return_period": 100.0,
-        "threshold_value": 1747.4311425436135
+        "threshold_value": 1792.070068359375
       },
       {
         "return_period": 200.0,
-        "threshold_value": 1930.515461550664
+        "threshold_value": 1990.01611328125
       },
       {
         "return_period": 500.0,
-        "threshold_value": 2172.0604555571695
+        "threshold_value": 2251.168212890625
       }
     ]
   }
