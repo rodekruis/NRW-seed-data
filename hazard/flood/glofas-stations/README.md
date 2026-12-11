@@ -54,3 +54,5 @@ The method and the proposal are in `data/analysis/glofas_v5_thresholds/` in the 
 ## GloFAS v5 Thresholds
 
 From the GloFAS v5 release (December 2026, AB#45891), the thresholds are those of GloFAS v5. They are written by `update_glofas_station_thresholds.py` in the NRW repository (`data/data_management/seed_data_management/flood/`), which also writes the production data migration; the mock forecasts are regenerated with them.
+
+Until ECMWF published its v5 threshold maps (11 December 2026), the thresholds were computed by NRW from the v5 reanalysis with ECMWF's method. Since then they are sampled from ECMWF's maps (`flood_threshold_glofas_v5_rl_*.nc`); the two differed by at most 9%, at stations with a strong trend. G6110 and G1344 lay on a cell boundary, where ECMWF's maps and the forecast gave different cells; they moved to the centre of the cell the forecast is read from.
