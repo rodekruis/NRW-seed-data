@@ -47,6 +47,216 @@
         "return_period": 500.0,
         "threshold_value": 3961.018310546875
       }
+    ],
+    "weekly_average_discharge": [
+      {
+        "week": 1,
+        "average_discharge": 1280.542
+      },
+      {
+        "week": 2,
+        "average_discharge": 1332.732
+      },
+      {
+        "week": 3,
+        "average_discharge": 1376.858
+      },
+      {
+        "week": 4,
+        "average_discharge": 1430.194
+      },
+      {
+        "week": 5,
+        "average_discharge": 1437.725
+      },
+      {
+        "week": 6,
+        "average_discharge": 1431.258
+      },
+      {
+        "week": 7,
+        "average_discharge": 1416.473
+      },
+      {
+        "week": 8,
+        "average_discharge": 1399.234
+      },
+      {
+        "week": 9,
+        "average_discharge": 1384.36
+      },
+      {
+        "week": 10,
+        "average_discharge": 1373.175
+      },
+      {
+        "week": 11,
+        "average_discharge": 1391.34
+      },
+      {
+        "week": 12,
+        "average_discharge": 1342.041
+      },
+      {
+        "week": 13,
+        "average_discharge": 1292.212
+      },
+      {
+        "week": 14,
+        "average_discharge": 1250.618
+      },
+      {
+        "week": 15,
+        "average_discharge": 1230.339
+      },
+      {
+        "week": 16,
+        "average_discharge": 1217.029
+      },
+      {
+        "week": 17,
+        "average_discharge": 1215.891
+      },
+      {
+        "week": 18,
+        "average_discharge": 1228.013
+      },
+      {
+        "week": 19,
+        "average_discharge": 1250.794
+      },
+      {
+        "week": 20,
+        "average_discharge": 1280.284
+      },
+      {
+        "week": 21,
+        "average_discharge": 1312.221
+      },
+      {
+        "week": 22,
+        "average_discharge": 1343.783
+      },
+      {
+        "week": 23,
+        "average_discharge": 1374.198
+      },
+      {
+        "week": 24,
+        "average_discharge": 1402.518
+      },
+      {
+        "week": 25,
+        "average_discharge": 1428.726
+      },
+      {
+        "week": 26,
+        "average_discharge": 1452.037
+      },
+      {
+        "week": 27,
+        "average_discharge": 1471.81
+      },
+      {
+        "week": 28,
+        "average_discharge": 1488.761
+      },
+      {
+        "week": 29,
+        "average_discharge": 1501.801
+      },
+      {
+        "week": 30,
+        "average_discharge": 1510.773
+      },
+      {
+        "week": 31,
+        "average_discharge": 1516.568
+      },
+      {
+        "week": 32,
+        "average_discharge": 1518.718
+      },
+      {
+        "week": 33,
+        "average_discharge": 1517.403
+      },
+      {
+        "week": 34,
+        "average_discharge": 1513.226
+      },
+      {
+        "week": 35,
+        "average_discharge": 1506.444
+      },
+      {
+        "week": 36,
+        "average_discharge": 1496.576
+      },
+      {
+        "week": 37,
+        "average_discharge": 1484.096
+      },
+      {
+        "week": 38,
+        "average_discharge": 1469.659
+      },
+      {
+        "week": 39,
+        "average_discharge": 1452.841
+      },
+      {
+        "week": 40,
+        "average_discharge": 1434.704
+      },
+      {
+        "week": 41,
+        "average_discharge": 1414.592
+      },
+      {
+        "week": 42,
+        "average_discharge": 1392.65
+      },
+      {
+        "week": 43,
+        "average_discharge": 1371.109
+      },
+      {
+        "week": 44,
+        "average_discharge": 1349.435
+      },
+      {
+        "week": 45,
+        "average_discharge": 1325.498
+      },
+      {
+        "week": 46,
+        "average_discharge": 1302.594
+      },
+      {
+        "week": 47,
+        "average_discharge": 1284.057
+      },
+      {
+        "week": 48,
+        "average_discharge": 1271.318
+      },
+      {
+        "week": 49,
+        "average_discharge": 1259.8
+      },
+      {
+        "week": 50,
+        "average_discharge": 1257.693
+      },
+      {
+        "week": 51,
+        "average_discharge": 1265.417
+      },
+      {
+        "week": 52,
+        "average_discharge": 1273.972
+      }
     ]
   },
   {
@@ -96,6 +306,216 @@
       {
         "return_period": 500.0,
         "threshold_value": 3854.61181640625
+      }
+    ],
+    "weekly_average_discharge": [
+      {
+        "week": 1,
+        "average_discharge": 1265.599
+      },
+      {
+        "week": 2,
+        "average_discharge": 1311.701
+      },
+      {
+        "week": 3,
+        "average_discharge": 1347.683
+      },
+      {
+        "week": 4,
+        "average_discharge": 1393.053
+      },
+      {
+        "week": 5,
+        "average_discharge": 1398.833
+      },
+      {
+        "week": 6,
+        "average_discharge": 1393.363
+      },
+      {
+        "week": 7,
+        "average_discharge": 1380.381
+      },
+      {
+        "week": 8,
+        "average_discharge": 1362.162
+      },
+      {
+        "week": 9,
+        "average_discharge": 1349.977
+      },
+      {
+        "week": 10,
+        "average_discharge": 1341.352
+      },
+      {
+        "week": 11,
+        "average_discharge": 1352.846
+      },
+      {
+        "week": 12,
+        "average_discharge": 1308.518
+      },
+      {
+        "week": 13,
+        "average_discharge": 1264.612
+      },
+      {
+        "week": 14,
+        "average_discharge": 1229.44
+      },
+      {
+        "week": 15,
+        "average_discharge": 1213.339
+      },
+      {
+        "week": 16,
+        "average_discharge": 1203.328
+      },
+      {
+        "week": 17,
+        "average_discharge": 1204.611
+      },
+      {
+        "week": 18,
+        "average_discharge": 1218.543
+      },
+      {
+        "week": 19,
+        "average_discharge": 1242.594
+      },
+      {
+        "week": 20,
+        "average_discharge": 1272.869
+      },
+      {
+        "week": 21,
+        "average_discharge": 1305.355
+      },
+      {
+        "week": 22,
+        "average_discharge": 1337.365
+      },
+      {
+        "week": 23,
+        "average_discharge": 1368.091
+      },
+      {
+        "week": 24,
+        "average_discharge": 1396.812
+      },
+      {
+        "week": 25,
+        "average_discharge": 1423.277
+      },
+      {
+        "week": 26,
+        "average_discharge": 1446.829
+      },
+      {
+        "week": 27,
+        "average_discharge": 1466.827
+      },
+      {
+        "week": 28,
+        "average_discharge": 1483.923
+      },
+      {
+        "week": 29,
+        "average_discharge": 1497.122
+      },
+      {
+        "week": 30,
+        "average_discharge": 1506.233
+      },
+      {
+        "week": 31,
+        "average_discharge": 1512.202
+      },
+      {
+        "week": 32,
+        "average_discharge": 1514.513
+      },
+      {
+        "week": 33,
+        "average_discharge": 1513.401
+      },
+      {
+        "week": 34,
+        "average_discharge": 1509.414
+      },
+      {
+        "week": 35,
+        "average_discharge": 1502.746
+      },
+      {
+        "week": 36,
+        "average_discharge": 1493.003
+      },
+      {
+        "week": 37,
+        "average_discharge": 1480.708
+      },
+      {
+        "week": 38,
+        "average_discharge": 1466.34
+      },
+      {
+        "week": 39,
+        "average_discharge": 1449.564
+      },
+      {
+        "week": 40,
+        "average_discharge": 1431.543
+      },
+      {
+        "week": 41,
+        "average_discharge": 1411.498
+      },
+      {
+        "week": 42,
+        "average_discharge": 1389.613
+      },
+      {
+        "week": 43,
+        "average_discharge": 1368.389
+      },
+      {
+        "week": 44,
+        "average_discharge": 1346.395
+      },
+      {
+        "week": 45,
+        "average_discharge": 1322.53
+      },
+      {
+        "week": 46,
+        "average_discharge": 1299.492
+      },
+      {
+        "week": 47,
+        "average_discharge": 1280.865
+      },
+      {
+        "week": 48,
+        "average_discharge": 1267.259
+      },
+      {
+        "week": 49,
+        "average_discharge": 1253.681
+      },
+      {
+        "week": 50,
+        "average_discharge": 1249.676
+      },
+      {
+        "week": 51,
+        "average_discharge": 1254.751
+      },
+      {
+        "week": 52,
+        "average_discharge": 1261.394
       }
     ]
   },
@@ -147,6 +567,216 @@
         "return_period": 500.0,
         "threshold_value": 769.52978515625
       }
+    ],
+    "weekly_average_discharge": [
+      {
+        "week": 1,
+        "average_discharge": 109.819
+      },
+      {
+        "week": 2,
+        "average_discharge": 134.207
+      },
+      {
+        "week": 3,
+        "average_discharge": 158.84
+      },
+      {
+        "week": 4,
+        "average_discharge": 181.854
+      },
+      {
+        "week": 5,
+        "average_discharge": 183.771
+      },
+      {
+        "week": 6,
+        "average_discharge": 182.58
+      },
+      {
+        "week": 7,
+        "average_discharge": 185.96
+      },
+      {
+        "week": 8,
+        "average_discharge": 183.231
+      },
+      {
+        "week": 9,
+        "average_discharge": 180.875
+      },
+      {
+        "week": 10,
+        "average_discharge": 176.001
+      },
+      {
+        "week": 11,
+        "average_discharge": 183.299
+      },
+      {
+        "week": 12,
+        "average_discharge": 166.311
+      },
+      {
+        "week": 13,
+        "average_discharge": 144.205
+      },
+      {
+        "week": 14,
+        "average_discharge": 120.207
+      },
+      {
+        "week": 15,
+        "average_discharge": 105.95
+      },
+      {
+        "week": 16,
+        "average_discharge": 86.331
+      },
+      {
+        "week": 17,
+        "average_discharge": 70.04
+      },
+      {
+        "week": 18,
+        "average_discharge": 58.408
+      },
+      {
+        "week": 19,
+        "average_discharge": 51.062
+      },
+      {
+        "week": 20,
+        "average_discharge": 47.298
+      },
+      {
+        "week": 21,
+        "average_discharge": 45.337
+      },
+      {
+        "week": 22,
+        "average_discharge": 44.483
+      },
+      {
+        "week": 23,
+        "average_discharge": 43.585
+      },
+      {
+        "week": 24,
+        "average_discharge": 42.88
+      },
+      {
+        "week": 25,
+        "average_discharge": 42.128
+      },
+      {
+        "week": 26,
+        "average_discharge": 41.46
+      },
+      {
+        "week": 27,
+        "average_discharge": 40.835
+      },
+      {
+        "week": 28,
+        "average_discharge": 40.638
+      },
+      {
+        "week": 29,
+        "average_discharge": 40.44
+      },
+      {
+        "week": 30,
+        "average_discharge": 39.196
+      },
+      {
+        "week": 31,
+        "average_discharge": 38.547
+      },
+      {
+        "week": 32,
+        "average_discharge": 37.57
+      },
+      {
+        "week": 33,
+        "average_discharge": 36.501
+      },
+      {
+        "week": 34,
+        "average_discharge": 35.907
+      },
+      {
+        "week": 35,
+        "average_discharge": 35.373
+      },
+      {
+        "week": 36,
+        "average_discharge": 34.421
+      },
+      {
+        "week": 37,
+        "average_discharge": 33.786
+      },
+      {
+        "week": 38,
+        "average_discharge": 33.623
+      },
+      {
+        "week": 39,
+        "average_discharge": 33.589
+      },
+      {
+        "week": 40,
+        "average_discharge": 33.61
+      },
+      {
+        "week": 41,
+        "average_discharge": 32.761
+      },
+      {
+        "week": 42,
+        "average_discharge": 32.538
+      },
+      {
+        "week": 43,
+        "average_discharge": 32.765
+      },
+      {
+        "week": 44,
+        "average_discharge": 33.385
+      },
+      {
+        "week": 45,
+        "average_discharge": 33.198
+      },
+      {
+        "week": 46,
+        "average_discharge": 35.198
+      },
+      {
+        "week": 47,
+        "average_discharge": 38.472
+      },
+      {
+        "week": 48,
+        "average_discharge": 44.848
+      },
+      {
+        "week": 49,
+        "average_discharge": 51.431
+      },
+      {
+        "week": 50,
+        "average_discharge": 65.707
+      },
+      {
+        "week": 51,
+        "average_discharge": 82.142
+      },
+      {
+        "week": 52,
+        "average_discharge": 94.302
+      }
     ]
   },
   {
@@ -197,6 +827,216 @@
       {
         "return_period": 500.0,
         "threshold_value": 3730.385009765625
+      }
+    ],
+    "weekly_average_discharge": [
+      {
+        "week": 1,
+        "average_discharge": 1234.534
+      },
+      {
+        "week": 2,
+        "average_discharge": 1268.677
+      },
+      {
+        "week": 3,
+        "average_discharge": 1291.115
+      },
+      {
+        "week": 4,
+        "average_discharge": 1324.283
+      },
+      {
+        "week": 5,
+        "average_discharge": 1328.443
+      },
+      {
+        "week": 6,
+        "average_discharge": 1323.962
+      },
+      {
+        "week": 7,
+        "average_discharge": 1310.565
+      },
+      {
+        "week": 8,
+        "average_discharge": 1292.254
+      },
+      {
+        "week": 9,
+        "average_discharge": 1284.054
+      },
+      {
+        "week": 10,
+        "average_discharge": 1278.532
+      },
+      {
+        "week": 11,
+        "average_discharge": 1282.222
+      },
+      {
+        "week": 12,
+        "average_discharge": 1246.349
+      },
+      {
+        "week": 13,
+        "average_discharge": 1212.522
+      },
+      {
+        "week": 14,
+        "average_discharge": 1187.687
+      },
+      {
+        "week": 15,
+        "average_discharge": 1178.847
+      },
+      {
+        "week": 16,
+        "average_discharge": 1175.947
+      },
+      {
+        "week": 17,
+        "average_discharge": 1182.721
+      },
+      {
+        "week": 18,
+        "average_discharge": 1200.764
+      },
+      {
+        "week": 19,
+        "average_discharge": 1227.232
+      },
+      {
+        "week": 20,
+        "average_discharge": 1258.858
+      },
+      {
+        "week": 21,
+        "average_discharge": 1292.175
+      },
+      {
+        "week": 22,
+        "average_discharge": 1324.904
+      },
+      {
+        "week": 23,
+        "average_discharge": 1356.177
+      },
+      {
+        "week": 24,
+        "average_discharge": 1385.446
+      },
+      {
+        "week": 25,
+        "average_discharge": 1412.299
+      },
+      {
+        "week": 26,
+        "average_discharge": 1436.157
+      },
+      {
+        "week": 27,
+        "average_discharge": 1456.495
+      },
+      {
+        "week": 28,
+        "average_discharge": 1473.795
+      },
+      {
+        "week": 29,
+        "average_discharge": 1487.244
+      },
+      {
+        "week": 30,
+        "average_discharge": 1496.718
+      },
+      {
+        "week": 31,
+        "average_discharge": 1502.892
+      },
+      {
+        "week": 32,
+        "average_discharge": 1505.564
+      },
+      {
+        "week": 33,
+        "average_discharge": 1504.802
+      },
+      {
+        "week": 34,
+        "average_discharge": 1501.094
+      },
+      {
+        "week": 35,
+        "average_discharge": 1494.625
+      },
+      {
+        "week": 36,
+        "average_discharge": 1485.157
+      },
+      {
+        "week": 37,
+        "average_discharge": 1473.104
+      },
+      {
+        "week": 38,
+        "average_discharge": 1458.849
+      },
+      {
+        "week": 39,
+        "average_discharge": 1442.162
+      },
+      {
+        "week": 40,
+        "average_discharge": 1424.277
+      },
+      {
+        "week": 41,
+        "average_discharge": 1404.332
+      },
+      {
+        "week": 42,
+        "average_discharge": 1382.553
+      },
+      {
+        "week": 43,
+        "average_discharge": 1361.424
+      },
+      {
+        "week": 44,
+        "average_discharge": 1339.094
+      },
+      {
+        "week": 45,
+        "average_discharge": 1315.237
+      },
+      {
+        "week": 46,
+        "average_discharge": 1291.787
+      },
+      {
+        "week": 47,
+        "average_discharge": 1272.663
+      },
+      {
+        "week": 48,
+        "average_discharge": 1257.3
+      },
+      {
+        "week": 49,
+        "average_discharge": 1241.038
+      },
+      {
+        "week": 50,
+        "average_discharge": 1232.978
+      },
+      {
+        "week": 51,
+        "average_discharge": 1232.435
+      },
+      {
+        "week": 52,
+        "average_discharge": 1234.82
       }
     ]
   }

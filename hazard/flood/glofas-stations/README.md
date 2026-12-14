@@ -56,3 +56,11 @@ The method and the proposal are in `data/analysis/glofas_v5_thresholds/` in the 
 From the GloFAS v5 release (December 2026, AB#45891), the thresholds are those of GloFAS v5. They are written by `update_glofas_station_thresholds.py` in the NRW repository (`data/data_management/seed_data_management/flood/`), which also writes the production data migration; the mock forecasts are regenerated with them.
 
 Until ECMWF published its v5 threshold maps (11 December 2026), the thresholds were computed by NRW from the v5 reanalysis with ECMWF's method. Since then they are sampled from ECMWF's maps (`flood_threshold_glofas_v5_rl_*.nc`); the two differed by at most 9%, at stations with a strong trend. G6110 and G1344 lay on a cell boundary, where ECMWF's maps and the forecast gave different cells; they moved to the centre of the cell the forecast is read from.
+
+## Weekly Average Discharge
+
+Each station has a `weekly_average_discharge`: the mean daily discharge per ISO week (1 to 52; week 53 counts as week 52), in m³/s. NRW's river discharge chart shows it as a reference line (AVG), for the week of the chart's first day (AB#45959).
+
+The averages are the mean of the GloFAS v5 reanalysis over 1996–2025 (the latest 30 full years), in the cell the station's forecast and thresholds are read from. They are computed in `data/analysis/average_discharge/` in the NRW-analysis repository (`check_weekly_average.py`), and written here by `update_glofas_station_weekly_average_discharge.py` in the NRW repository (`data/data_management/seed_data_management/flood/`), which also writes the production data migration.
+
+An average of 0 is valid: some rivers run dry in the model in some weeks.
